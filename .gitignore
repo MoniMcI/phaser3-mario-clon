@@ -1,0 +1,23 @@
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node modules (si usamos npm en el futuro)
+node_modules/
+
+# Build files (si usamos build tools en el futuro)
+dist/
+build/
